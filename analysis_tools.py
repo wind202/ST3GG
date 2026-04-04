@@ -1,6 +1,5 @@
-"""
-STEGOSAURUS WRECKS - Comprehensive Analysis Tools
-Complete toolkit for steganography detection across all file types
+
+complete toolkit for steganography detection across all file types
 
 This module provides 264+ analysis functions covering:
 - Images: PNG, JPEG, GIF, BMP, WebP, TIFF, ICO, HEIC, AVIF, SVG
