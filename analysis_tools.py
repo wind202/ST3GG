@@ -1,7 +1,7 @@
 
 complete toolkit for steganography detection across all file types
 
-This module provides 264+ analysis functions covering:
+This module provides 265+ analysis functions covering:
 - Images: PNG, JPEG, GIF, BMP, WebP, TIFF, ICO, HEIC, AVIF, SVG
 - Audio: WAV, MP3, FLAC, OGG
 - Video: AVI, MKV
